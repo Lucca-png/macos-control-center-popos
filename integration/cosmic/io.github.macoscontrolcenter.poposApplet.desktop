@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=Control Center
+Comment=Open the macOS-inspired Control Center for Pop!_OS
+Type=Application
+Exec=cosmic-panel-button io.github.macoscontrolcenter.PopOS
+Icon=io.github.macoscontrolcenter.PopOS
+Categories=System;
+StartupNotify=true
+NoDisplay=true
+X-CosmicApplet=true
+X-CosmicShrinkable=true
+X-CosmicHoverPopup=Auto
+X-OverflowPriority=10

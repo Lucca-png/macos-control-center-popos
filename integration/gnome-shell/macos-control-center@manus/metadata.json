@@ -1,0 +1,8 @@
+{
+  "uuid": "macos-control-center@manus",
+  "name": "macOS Control Center for Pop!_OS",
+  "description": "Adiciona ao painel do GNOME um atalho para o Control Center inspirado no macOS.",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "url": "https://github.com/OWNER/macos-control-center-popos",
+  "version": 1
+}

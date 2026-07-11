@@ -1,0 +1,10 @@
+/target
+/cosmic-applet/target
+*.log
+.DS_Store
+*.swp
+*.tmp
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]

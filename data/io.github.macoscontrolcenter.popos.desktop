@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=macOS Control Center for Pop!_OS
+Name[pt_BR]=Central de Controle para Pop!_OS
+Comment=Control Wi-Fi, Bluetooth, audio, brightness, media and power
+Comment[pt_BR]=Controle Wi-Fi, Bluetooth, áudio, brilho, mídia e energia
+Type=Application
+Exec=macos-control-center-popos
+Icon=io.github.macoscontrolcenter.popos
+Terminal=false
+Categories=Settings;
+Keywords=control;center;wifi;bluetooth;audio;brightness;popos;cosmic;gnome;
+StartupNotify=true
+DBusActivatable=false
